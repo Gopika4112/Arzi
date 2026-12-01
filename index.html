@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f5c4d">
+  <meta name="description" content="Arzi keeps welfare, health and school paperwork moving: every paper becomes a next step, deadline and reply, on the device.">
+  <title>Arzi</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top no-print">
+    <a class="brand" href="#/"><img src="icon.svg" alt="" width="30" height="30"><span>Arzi</span></a>
+    <nav><a href="#/about" data-i18n-about>About</a><button class="ghost small" data-act="lang">हिन्दी</button></nav>
+  </header>
+  <main id="app"></main>
+  <nav class="bottom no-print" aria-label="Main">
+    <a href="#/" data-nav=""><b aria-hidden="true">◉</b><span>Today</span></a>
+    <a href="#/people" data-nav="people"><b aria-hidden="true">☰</b><span>People</span></a>
+    <a href="#/inbox" data-nav="inbox" class="add"><b aria-hidden="true">+</b><span>Add paper</span></a>
+    <a href="#/community" data-nav="community"><b aria-hidden="true">▦</b><span>Community</span></a>
+  </nav>
+  <noscript>Arzi needs JavaScript to run.</noscript>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>

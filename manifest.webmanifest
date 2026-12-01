@@ -1,0 +1,16 @@
+{
+  "name": "Arzi",
+  "short_name": "Arzi",
+  "description": "Keeps welfare, health and school paperwork moving, on your device.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf7ef",
+  "theme_color": "#0f5c4d",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "share_target": { "action": "./index.html", "method": "GET", "params": { "title": "title", "text": "text" } }
+}
